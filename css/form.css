@@ -34,11 +34,38 @@ input{
     border-radius: 4px;
     cursor: pointer;
 }
-.button {
-    background-color: #4CAF50;
-    color: white;
-    border: none;
-    padding: 0.5rem 1rem;
+.button-34 {
+    display: inline-block; 
+    box-sizing: border-box;
+    padding: 0 20px;
+    margin: 0 15px 15px 0;
+    outline: none;
+    border: none; 
     border-radius: 4px;
+    height: 32px;
+    line-height: 32px;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    color: #fff;
+    background-color: #3775dd;
+    box-shadow: 0 2px #21487f;
     cursor: pointer;
+    user-select: none;
+    appearance: none;
+    touch-action: manipulation; 
+    vertical-align: top;
+}
+.button-34:hover {
+    background-color: #002fed;
+}
+.button-34:active {
+    background-color: #2f599e !important;
+}
+.button-34:focus-visible {
+    box-shadow: 0 0 0 3px lightskyblue;
+}
+.button-34:disabled {
+    background-color: #6c87b5;
+    pointer-events: none;
 }
