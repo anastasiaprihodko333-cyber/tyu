@@ -1,0 +1,270 @@
+
+/* Загальні налаштування */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background: #f0f0f0;
+    color: #000;
+    padding: 20px;
+}
+
+/* Шапка сторінки */
+.header {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    text-align: center;
+}
+
+.header h1 {
+    padding: 12px;
+    font-size: 28px;
+    font-weight: normal;
+
+    background: linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        purple,
+        #ff00aa
+    );
+
+    border: 1px solid #aaa;
+    border-radius: 8px;
+}
+
+.header p {
+    margin-top: 12px;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Основна сітка */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* Блоки зі списками */
+.list-card {
+    background: #fff;
+    border: 1px solid #999;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    padding: 15px;
+    min-width: 0;
+}
+
+/* Заголовки блоків */
+.list-card h2 {
+    background: #ffffe0;
+    border: 1px solid #b5b5a0;
+    padding: 10px;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.description {
+    margin-bottom: 12px;
+    color: #444;
+}
+
+/* Маркований і нумерований списки */
+.color-list,
+.number-list {
+    padding: 0;
+    list-style-position: inside;
+}
+
+/* Елемент списку */
+.color-list li,
+.number-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 9px;
+    margin-bottom: 3px;
+
+    background: #add8e6;
+    border: 1px solid #aaa;
+
+    transition: background 0.2s;
+}
+
+/* Чергування фону */
+.color-list li:nth-child(even),
+.number-list li:nth-child(even) {
+    background: #ffffe0;
+}
+
+/* Наведення */
+.color-list li:hover,
+.number-list li:hover {
+    background: #90ee90;
+}
+
+/* Кольорові квадратики */
+.color-box {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    flex-shrink: 0;
+    border: 1px solid #888;
+}
+
+/* Назва кольору займає вільне місце */
+.color-list li span:nth-child(2),
+.number-list li span:nth-child(2) {
+    flex: 1;
+}
+
+/* HEX-код */
+.hex {
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* Кольори */
+.white  { background: #FFFFFF; }
+.red    { background: #FF0000; }
+.darkred { background: #8B0000; }
+.orange { background: #FFA500; }
+.yellow { background: #FFFF00; }
+.lime   { background: #00FF00; }
+.green  { background: #008000; }
+.blue   { background: #0000FF; }
+.cyan   { background: #00FFFF; }
+.purple { background: #800080; }
+.pink   { background: #FFC0CB; }
+.violet { background: #EE82EE; }
+.gold   { background: #FFD700; }
+.gray   { background: #808080; }
+.navy   { background: #000080; }
+.black  { background: #000000; }
+
+/* Список із власними маркерами */
+.custom-list {
+    list-style: none;
+    padding: 5px;
+}
+
+.custom-list li {
+    padding: 10px;
+    margin-bottom: 5px;
+    background: #add8e6;
+    border: 1px solid #aaa;
+}
+
+/* Кольорові кружечки перед текстом */
+.custom-list li::before {
+    content: "●";
+    margin-right: 12px;
+    color: #ff0000;
+    font-size: 18px;
+}
+
+.custom-list li:nth-child(2)::before {
+    color: #ffa500;
+}
+
+.custom-list li:nth-child(3)::before {
+    color: #e6c900;
+}
+
+.custom-list li:nth-child(4)::before {
+    color: #008000;
+}
+
+.custom-list li:nth-child(5)::before {
+    color: #009dff;
+}
+
+.custom-list li:nth-child(6)::before {
+    color: #800080;
+}
+
+/* Вкладений список */
+.nested-list {
+    padding: 12px 12px 12px 35px;
+    background: #add8e6;
+    border: 1px solid #aaa;
+}
+
+.nested-list > li {
+    padding: 8px 0;
+}
+
+.nested-list ul {
+    padding: 8px 0 0 25px;
+    list-style-type: circle;
+}
+
+.nested-list ul li {
+    padding: 5px;
+    margin-bottom: 3px;
+    background: #ffffe0;
+}
+
+/* Підвал */
+footer {
+    max-width: 1000px;
+    margin: 25px auto 0;
+    padding: 15px;
+    text-align: center;
+    background: #ffffe0;
+    border: 1px solid #aaa;
+}
+
+/* Планшети */
+@media (max-width: 700px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Телефони */
+@media (max-width: 400px) {
+    body {
+        padding: 10px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+
+    .list-card {
+        padding: 8px;
+    }
+
+    .list-card h2 {
+        font-size: 16px;
+    }
+
+    .color-list li,
+    .number-list li {
+        gap: 6px;
+        padding: 7px 4px;
+    }
+
+    .hex {
+        font-size: 10px;
+    }
+
+    .color-box {
+        width: 20px;
+        height: 20px;
+    }
+}

@@ -1,0 +1,170 @@
+
+/* Загальні налаштування */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background: #f0f0f0;
+    padding: 25px 12px;
+    color: #000;
+}
+
+/* Контейнер таблиці */
+
+.table-container {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Таблиця */
+
+.color-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+/* Заголовок HTML COLORS */
+
+.main-title {
+    background: linear-gradient(
+        90deg,
+        red,
+        orange,
+        yellow,
+        lime,
+        cyan,
+        blue,
+        purple,
+        #ff00aa
+    );
+
+    color: black;
+    font-size: 20px;
+    font-weight: normal;
+    text-align: center;
+    padding: 8px;
+    border: 1px solid #aaa;
+}
+
+/* Назви стовпців */
+
+.column-title th {
+    background: #ffffe0;
+    font-size: 16px;
+    padding: 10px 5px;
+    border: 2px solid #b5b5a0;
+    text-align: center;
+}
+
+/* Розміри стовпців */
+
+.color-table th:first-child,
+.color-table td:first-child {
+    width: 18%;
+}
+
+.color-table th:nth-child(2),
+.color-table td:nth-child(2) {
+    width: 18%;
+}
+
+.color-table th:nth-child(3),
+.color-table td:nth-child(3) {
+    width: 20%;
+}
+
+.color-table th:nth-child(4),
+.color-table td:nth-child(4) {
+    width: 24%;
+}
+
+.color-table th:nth-child(5),
+.color-table td:nth-child(5) {
+    width: 20%;
+}
+
+/* Комірки таблиці */
+
+.color-table td {
+    padding: 10px 6px;
+    border: 1px solid #888;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Фон комірок з інформацією */
+
+.color-table tbody td:not(.color-preview) {
+    background-color: #add8e6;
+}
+
+/* Чергування кольорів рядків */
+
+.color-table tbody tr:nth-child(even)
+td:not(.color-preview) {
+    background-color: #ffffe0;
+}
+
+/* Зразок кольору */
+
+.color-preview {
+    height: 40px;
+    border: 2px solid #888 !important;
+}
+
+/* Наведення на рядок */
+
+.color-table tbody tr:hover td:not(.color-preview) {
+    background-color: #b6f2b6;
+    transition: background-color 0.2s ease;
+}
+
+/* Підвал */
+
+footer {
+    text-align: center;
+    padding: 15px 8px;
+    background: #ffffe0;
+    border: 1px solid #aaa;
+    font-size: 13px;
+}
+
+/* Адаптація для телефонів */
+
+@media (max-width: 550px) {
+    body {
+        padding: 12px 5px;
+    }
+
+    .main-title {
+        font-size: 17px;
+        padding: 7px 3px;
+    }
+
+    .column-title th {
+        font-size: 12px;
+        padding: 8px 2px;
+    }
+
+    .color-table td {
+        font-size: 11px;
+        padding: 8px 3px;
+    }
+
+    .color-preview {
+        height: 32px;
+    }
+
+    footer {
+        font-size: 11px;
+    }
+}

@@ -1,0 +1,258 @@
+/* Загальні налаштування */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #e0f7fa, #e8eaf6);
+    overflow-x: hidden;
+}
+
+p {
+    font-size: 24px;
+    font-weight: bold;
+    color: #263238;
+    text-align: center;
+}
+
+/* Загальний вигляд блоків */
+.d1, .d2, .d3, .d4, .d5, .d6,
+.d7, .d8, .d9, .d10, .d11, .d12,
+.d13, .d14, .d15, .d16, .d17, .d18 {
+    width: 65px;
+    height: 65px;
+    margin: 12px;
+    border-radius: 12px;
+    position: relative;
+}
+
+/* 1. Рух праворуч */
+.d1 {
+    background: #f44336;
+    animation: rightMove 3s linear infinite alternate;
+}
+
+/* 2. Рух ліворуч і праворуч */
+.d2 {
+    background: #ff9800;
+    animation: rightMove 2s ease infinite alternate;
+}
+
+/* 3. Поява руху з повільним стартом */
+.d3 {
+    background: #ffeb3b;
+    animation: rightMove 2s ease-in infinite alternate;
+}
+
+/* 4. Рух із плавним завершенням */
+.d4 {
+    background: #4caf50;
+    animation: rightMove 2s ease-out infinite alternate;
+}
+
+/* 5. Плавний початок і кінець */
+.d5 {
+    background: #00bcd4;
+    animation: rightMove 2s ease-in-out infinite alternate;
+}
+
+/* 6. Обертання */
+.d6 {
+    background: #3f51b5;
+    animation: rotateBox 3s linear infinite;
+}
+
+/* 7. Стрибки */
+.d7 {
+    background: #9c27b0;
+    animation: jump 1s ease-in-out infinite alternate;
+}
+
+/* 8. Збільшення та зменшення */
+.d8 {
+    background: #e91e63;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* 9. Рух по вертикалі */
+.d9 {
+    background: #795548;
+    animation: verticalMove 2s ease-in-out infinite alternate;
+}
+
+/* 10. Зміна кольору */
+.d10 {
+    background: #607d8b;
+    animation: colorChange 3s linear infinite alternate;
+}
+
+/* 11–16. Типи швидкості руху */
+.d11, .d12, .d13, .d14, .d15, .d16 {
+    width: 100px;
+    height: 40px;
+    padding: 5px;
+    box-sizing: border-box;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+}
+
+.d11 {
+    background: #f44336;
+    animation: rightMove 3s linear infinite alternate;
+}
+
+.d12 {
+    background: #ff9800;
+    animation: rightMove 3s ease infinite alternate;
+}
+
+.d13 {
+    background: #4caf50;
+    animation: rightMove 3s ease-in infinite alternate;
+}
+
+.d14 {
+    background: #2196f3;
+    animation: rightMove 3s ease-out infinite alternate;
+}
+
+.d15 {
+    background: #9c27b0;
+    animation: rightMove 3s ease-in-out infinite alternate;
+}
+
+.d16 {
+    background: #009688;
+    animation: rightMove 3s cubic-bezier(.68, -0.55, .27, 1.55) infinite alternate;
+}
+
+/* 17. Нахил блока */
+.d17 {
+    background: #ff5722;
+    animation: tilt 2s ease-in-out infinite alternate;
+}
+
+/* 18. Рух по колу */
+.d18 {
+    background: #673ab7;
+    animation: rotateBox 2s linear infinite;
+}
+
+/* Анімація напису Україна */
+.uk {
+    font-size: 42px;
+    font-weight: bold;
+    color: #0057b8;
+    animation: ukMove 3s ease-in-out infinite alternate;
+}
+
+/* Ключові кадри */
+
+/* Рух горизонтально */
+@keyframes rightMove {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(200px);
+    }
+}
+
+/* Обертання */
+@keyframes rotateBox {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Стрибок */
+@keyframes jump {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-50px);
+    }
+}
+
+/* Пульсація */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.3);
+    }
+}
+
+/* Рух угору та вниз */
+@keyframes verticalMove {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(40px);
+    }
+}
+
+/* Зміна кольору */
+@keyframes colorChange {
+    from {
+        background: #607d8b;
+    }
+    to {
+        background: #ff4081;
+    }
+}
+
+/* Нахил */
+@keyframes tilt {
+    from {
+        transform: rotate(-15deg);
+    }
+    to {
+        transform: rotate(15deg);
+    }
+}
+
+/* Рух напису */
+@keyframes ukMove {
+    from {
+        transform: translateX(-30px);
+        color: #0057b8;
+    }
+    to {
+        transform: translateX(30px);
+        color: #ffd700;
+    }
+}
+.sprite-container {
+    height: 100vh; /*100% высоты экрана*/
+    display: flex;
+    align-items: center; /*чтобы картинка была по центру*/
+}
+
+.sprite-image {
+    height: 105px; /*высота спрайта (высота одного кадра)*/
+    width: 100px; /*ширина спрайта (ширина одного кадра)*/
+    background: url(https://d-nik.pro/images/stories/santa.jpg) 0px 0px; /*картинка со спрайтами с позицией в верхнем левом углу (0px 0px)*/
+    animation: play 0.8s steps(6) infinite, /*анимация называется play, скорость анимации 0.8s, нужно сделать 6 шагов (6 кадров), анимация происходит непрерывно (зациклено) - infinite*/
+        step 15s linear infinite; /*ещё одна анимация, длительностью 15s, линейный, зацикленый*/
+    position: absolute; 
+    left: 0;
+}
+
+@keyframes play {
+    100% {
+        background-position: -600px; /*ширина картинки со спрайтами*/
+    }
+}
+
+@keyframes step {
+    100% {
+        left: 100%; /*передвижение влево до самого конца*/
+    }
+}

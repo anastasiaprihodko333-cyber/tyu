@@ -1,0 +1,410 @@
+
+/* =========================
+   1. ЗАГАЛЬНІ НАЛАШТУВАННЯ
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f3f8;
+    color: #29243b;
+    min-height: 100vh;
+}
+
+/* =========================
+   2. ЗАГОЛОВОК СТОРІНКИ
+========================= */
+
+.header {
+    text-align: center;
+    padding: 55px 20px 40px;
+}
+
+.header h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        90deg,
+        #ff416c,
+        #8e44ad,
+        #3498db
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.header p {
+    color: #777185;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* =========================
+   3. СІТКА ГРАДІЄНТІВ
+========================= */
+
+.container {
+    width: min(1100px, 92%);
+    margin: 0 auto 50px;
+
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* =========================
+   4. КАРТКИ
+========================= */
+
+.gradient-card {
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(40, 25, 65, 0.07);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.gradient-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 28px rgba(40, 25, 65, 0.15);
+}
+
+/* Назви градієнтів */
+
+.gradient-card h2 {
+    font-size: 15px;
+    text-align: center;
+    margin: 14px 5px 7px;
+}
+
+.gradient-card p {
+    font-size: 12px;
+    color: #827b90;
+    text-align: center;
+    margin: 0 5px 10px;
+    line-height: 1.5;
+}
+
+/* =========================
+   5. ОСНОВА ГРАДІЄНТІВ
+========================= */
+
+.gradient {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    transition: transform 0.4s ease;
+}
+
+.gradient-card:hover .gradient {
+    transform: scale(1.03);
+}
+
+/* =========================
+   6. ГРАДІЄНТ №1
+   КОЛЬОРОВІ ПРОМЕНІ
+========================= */
+
+.gradient-1 {
+    background: conic-gradient(
+        from 0deg,
+        #0037ff 0deg 45deg,
+        #ff003c 45deg 90deg,
+        #ffed00 90deg 135deg,
+        #00b94f 135deg 180deg,
+        #ff003c 180deg 225deg,
+        #0037ff 225deg 270deg,
+        #ffed00 270deg 315deg,
+        #00b94f 315deg 360deg
+    );
+}
+
+/* =========================
+   7. ГРАДІЄНТ №2
+   КАЛЕЙДОСКОП
+========================= */
+
+.gradient-2 {
+    background: repeating-conic-gradient(
+        #ff1744 0deg 15deg,
+        #ffea00 15deg 30deg,
+        #00e676 30deg 45deg,
+        #2979ff 45deg 60deg,
+        #d500f9 60deg 75deg,
+        #ff9100 75deg 90deg
+    );
+}
+
+/* =========================
+   8. ГРАДІЄНТ №3
+   ВЕСЕЛКОВЕ КОЛО
+========================= */
+
+.gradient-3 {
+    background: conic-gradient(
+        red,
+        orange,
+        yellow,
+        #00d84a,
+        cyan,
+        blue,
+        #a000ff,
+        magenta,
+        red
+    );
+}
+
+/* =========================
+   9. ГРАДІЄНТ №4
+   РАЙДУЖНІ ПРОМЕНІ
+========================= */
+
+.gradient-4 {
+    background: repeating-conic-gradient(
+        from 0deg,
+        #ff004c 0deg 10deg,
+        #ffdd00 10deg 20deg,
+        #00e5ff 20deg 30deg,
+        #8c00ff 30deg 40deg,
+        #ff004c 40deg 50deg
+    );
+}
+
+/* =========================
+   10. ГРАДІЄНТ №5
+   ПАСТЕЛЬНИЙ
+========================= */
+
+.gradient-5 {
+    background:
+        radial-gradient(
+            ellipse at 10% 10%,
+            #ffb5a7,
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 90% 15%,
+            #ffec99,
+            transparent 50%
+        ),
+        radial-gradient(
+            ellipse at 15% 90%,
+            #85e3ce,
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 90% 85%,
+            #a8c7fa,
+            transparent 55%
+        ),
+        linear-gradient(
+            135deg,
+            #f9d7f7,
+            #fff5dc
+        );
+}
+
+/* =========================
+   11. ГРАДІЄНТ №6
+   ПЕРЕЛИВЧАСТА СФЕРА
+========================= */
+
+.gradient-6 {
+    background:
+        radial-gradient(
+            circle at 30% 25%,
+            #ffb2b2,
+            transparent 50%
+        ),
+        linear-gradient(
+            135deg,
+            #f6a5c0,
+            #b6a6f6,
+            #8de0d1,
+            #ffe4a8
+        );
+}
+
+/* =========================
+   12. ГРАДІЄНТ №7
+   СВІТЛОВІ ПРОМЕНІ
+========================= */
+
+.gradient-7 {
+    background: repeating-conic-gradient(
+        from 15deg,
+        #ffffff 0deg 8deg,
+        #c2a8ef 12deg,
+        #ffcf9e 20deg,
+        #8ddedb 28deg,
+        #ffffff 36deg
+    );
+}
+
+/* =========================
+   13. ГРАДІЄНТ №8
+   КОСМІЧНІ КОЛЬОРИ
+========================= */
+
+.gradient-8 {
+    background:
+        repeating-conic-gradient(
+            from 30deg,
+            #0011a8 0deg,
+            #ffea00 15deg,
+            #ff0080 25deg,
+            #00f5ff 38deg,
+            #5414b4 48deg,
+            #0011a8 60deg
+        );
+}
+
+/* =========================
+   14. ГРАДІЄНТ №9
+   ЗАХІД СОНЦЯ
+========================= */
+
+.gradient-9 {
+    background:
+        radial-gradient(
+            ellipse at 20% 20%,
+            #fff2a8,
+            transparent 60%
+        ),
+        radial-gradient(
+            ellipse at 85% 25%,
+            #ffb2c6,
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 50% 100%,
+            #ff8c69,
+            transparent 60%
+        ),
+        linear-gradient(
+            135deg,
+            #ffd6e7,
+            #ffb59e,
+            #fff1a8
+        );
+}
+
+/* =========================
+   15. ГРАДІЄНТ №10
+   ОПТИЧНІ КІЛЬЦЯ
+========================= */
+
+.gradient-10 {
+    background: repeating-radial-gradient(
+        circle at center,
+        #111111 0px 2px,
+        #f6ff00 2px 4px,
+        #ffffff 4px 6px
+    );
+}
+
+/* =========================
+   16. ФОРМИ ГРАДІЄНТІВ
+========================= */
+
+/* Квадратні */
+
+.gradient-card:nth-child(4n) .gradient {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 8px;
+    margin: 0 auto;
+}
+
+/* Круглі */
+
+.gradient-card:nth-child(3n + 1):not(:nth-child(4n)) .gradient,
+.gradient-card:nth-child(3n) .gradient {
+    width: 82%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+/* Овальні */
+
+.gradient-card:nth-child(3n + 2):not(:nth-child(4n)) .gradient {
+    width: 100%;
+    aspect-ratio: 1.5 / 1;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+/* =========================
+   17. НИЖНЯ ЧАСТИНА
+========================= */
+
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+    color: #827b90;
+    font-size: 13px;
+}
+
+/* =========================
+   18. ПЛАНШЕТИ
+========================= */
+
+@media (max-width: 850px) {
+    .container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .header h1 {
+        font-size: 34px;
+    }
+}
+
+/* =========================
+   19. ТЕЛЕФОНИ
+========================= */
+
+@media (max-width: 560px) {
+    .container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .header {
+        padding: 35px 15px 25px;
+    }
+
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .header p {
+        font-size: 14px;
+    }
+
+    .gradient-card {
+        padding: 7px;
+    }
+
+    .gradient-card h2 {
+        font-size: 13px;
+    }
+
+    .gradient-card p {
+        font-size: 11px;
+    }
+}

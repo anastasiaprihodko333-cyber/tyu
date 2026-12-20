@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя первая страница</title>
+    <link rel="stylesheet" href="Html\css\blocks.css">
+    <style>
+        p {
+            font-size: 50px;
+            background-color: aquamarine;
+            color: yellow;
+        }
+
+        span {
+            color: olivedrab;
+            display: block;
+            border: green 2px dotted;
+        }
+
+        a {
+            text-decoration: none;
+            border: dashed 2px teal;
+            font-size: 24px;
+            background-color: orange;
+            color: blue;
+            margin: 10px;
+            padding: 5px 10px;
+        }
+
+        a:hover {
+            font-weight: 700;
+            border: orange;
+            color: orange;
+            background-color: teal;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        li {
+            display: inline-block;
+        }
+
+        div {
+            border-width: 30px;
+        }
+
+        #first {
+            background-color: aqua;
+            width: 500px;
+            height: 500px;
+            font-size: 50px;
+            justify-content: center;
+            align-items: center;
+            display: flex;
+            border-style: dashed dotted;
+            border-color: red orange navy fuchsia;
+            border-radius: 10% 20%;
+        }
+
+        #second {
+            width: 700px;
+            height: 800px;
+            padding: 50px;
+            background-color: grey;
+            border-style: groove;
+            border-color: red orange;
+            margin-top: 30px;
+        }
+
+        #third, #fourth {
+            width: 900px;
+            height: 200px;
+            background-color: pink;
+            border-style: dashed;
+            border-color: orange;
+            margin: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Моя HTML-страница</h1>
+
+    <p>Это пример абзаца</p>
+
+    <span>Это текст внутри span</span>
+
+    <h2>Ссылки</h2>
+
+    <ul>
+        <li><a href="https://google.com">Google</a></li>
+        <li><a href="https://youtube.com">YouTube</a></li>
+        <li><a href="https://wikipedia.org">Wikipedia</a></li>
+    </ul>
+
+    <h2>Первый блок</h2>
+
+    <div id="first">
+        Первый блок
+    </div>
+
+    <h2>Второй блок</h2>
+
+    <div id="second">
+        Второй блок
+    </div>
+
+    <h2>Третий блок</h2>
+
+    <div id="third">
+        Третий блок
+    </div>
+
+    <h2>Четвёртый блок</h2>
+
+    <div id="fourth">
+        Четвёртый блок
+    </div>
+
+</body>
+</html>

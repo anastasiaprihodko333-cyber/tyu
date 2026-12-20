@@ -1,0 +1,51 @@
+body{
+    background-color: lightcyan;
+}
+h1{
+    font-family: 'Linux Libertine','Georgia','Times','Source Serif 4',serif;
+    line-height: 1.375;
+    font-weight: 400;
+    letter-spacing: 2px;
+    text-align: center;
+}
+h2{
+    color: blue;
+
+}
+p{
+    text-align: justify;
+    font-family: sans-serif;
+    line-height: 24px;
+}
+.fr{
+    border: solid darkgray 1px;
+    float: right;
+    padding: 5px;
+}
+.fr img{
+    width: 300px;
+}
+.fl{
+    border: solid darkgray 1px;
+    float: left;
+    padding: 5px;
+}
+.fl img{
+    width: 200px;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+    text-decoration-style: wavy;
+}
+a:active{
+    color: green;
+}
+a:visited{
+    color: darkmagenta;
+}
